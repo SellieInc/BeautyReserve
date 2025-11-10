@@ -16,7 +16,7 @@ const Navigation = () => {
               <Sparkles className="h-5 w-5 text-foreground" />
             </div>
             <span className="text-xl font-bold bg-gradient-coral bg-clip-text text-transparent">
-              GlowUp
+              BeautyReserve
             </span>
           </Link>
 

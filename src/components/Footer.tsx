@@ -15,7 +15,7 @@ const Footer = () => {
                 <Sparkles className="h-5 w-5 text-foreground" />
               </div>
               <span className="text-xl font-bold bg-gradient-coral bg-clip-text text-transparent">
-                GlowUp
+                BeautyReserve
               </span>
             </div>
             <p className="text-muted-foreground text-sm">
@@ -108,7 +108,7 @@ const Footer = () => {
 
         {/* Bottom */}
         <div className="pt-8 border-t border-border/50 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-muted-foreground">
-          <p>© 2024 GlowUp. All rights reserved.</p>
+          <p>© 2024 BeautyReserve. All rights reserved.</p>
           <div className="flex gap-6">
             <Link to="/privacy" className="hover:text-foreground transition-colors">
               Privacy Policy
